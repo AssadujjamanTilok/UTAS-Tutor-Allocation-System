@@ -1,0 +1,21 @@
+Tutor Allocation System – Access Instructions
+
+Please note: The system is hosted on the UTAS School of ICT network, so you must be connected to the UTAS network to access it.
+If you are off-campus, you will need to connect via the UTAS GlobalProtect VPN.
+
+1. Connect to UTAS VPN (GlobalProtect)
+
+Access the VPN using the following link:
+🔗 https://myvpn.utas.edu.au/SAML20/SP/ACS
+
+Once connected, you will be able to reach internal development servers without issues.
+
+2. System Login URL
+
+Use this link to open the Tutor Allocation & Database System:
+🔗 http://testlab-dev-172.cis.utas.edu.au
+
+3. Login Credentials
+
+Username: admin
+Password: abcabc
